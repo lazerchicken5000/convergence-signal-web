@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T13:00:02.579Z",
+  "generated_at": "2026-11-30T13:00:02.323Z",
   "total_leaders_analyzed": 698,
   "candidates": [
     {
@@ -115,7 +115,7 @@
       "name": "kirsten korosec",
       "leader_type": "architect",
       "entity_type": "individual",
-      "score": 0.294,
+      "score": 0.298,
       "tier": "established",
       "trajectory": "stable",
       "rank_change": 0,
@@ -128,7 +128,7 @@
         },
         {
           "signal": "content_volume",
-          "value": 0.9
+          "value": 0.95
         },
         {
           "signal": "cross_source_mentions",
@@ -944,6 +944,41 @@
     },
     {
       "rank": 28,
+      "id": "kaden_zheng",
+      "name": "kaden zheng",
+      "leader_type": "architect",
+      "entity_type": "individual",
+      "score": 0.226,
+      "tier": "established",
+      "trajectory": "stable",
+      "rank_change": 0,
+      "score_change": 0,
+      "is_new_entrant": false,
+      "top_signals": [
+        {
+          "signal": "social_pagerank",
+          "value": 1
+        },
+        {
+          "signal": "cross_source_mentions",
+          "value": 0.4
+        },
+        {
+          "signal": "content_volume",
+          "value": 0.05
+        }
+      ],
+      "pattern_count": 0,
+      "domains": [
+        "academic"
+      ],
+      "source_types": [
+        "arxiv",
+        "citation"
+      ]
+    },
+    {
+      "rank": 29,
       "id": "microsoft",
       "name": "microsoft",
       "leader_type": "architect",
@@ -978,7 +1013,7 @@
       ]
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "andrej_karpathy",
       "name": "andrej karpathy",
       "leader_type": "architect",
@@ -1009,41 +1044,6 @@
       ],
       "source_types": [
         "youtube",
-        "citation"
-      ]
-    },
-    {
-      "rank": 30,
-      "id": "cloudflare",
-      "name": "cloudflare",
-      "leader_type": "architect",
-      "entity_type": "organization",
-      "score": 0.216,
-      "tier": "established",
-      "trajectory": "stable",
-      "rank_change": 0,
-      "score_change": 0,
-      "is_new_entrant": false,
-      "top_signals": [
-        {
-          "signal": "social_pagerank",
-          "value": 0.93
-        },
-        {
-          "signal": "cross_source_mentions",
-          "value": 0.4
-        },
-        {
-          "signal": "content_volume",
-          "value": 0.05
-        }
-      ],
-      "pattern_count": 0,
-      "domains": [
-        "open_source"
-      ],
-      "source_types": [
-        "github",
         "citation"
       ]
     }
